@@ -161,6 +161,11 @@
   }
 }
 
+
+.completed {
+  text-decoration : line-through;
+}
+
 .ticks {
   position: relative;
   width: 100%;
